@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Karin Holmgren  Growth Marketing, Demand Gen & Marketing Operations Leader</title>
+  <title>Karin Holmgren | Growth Marketing, Demand Gen &amp; Marketing Operations Leader</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -258,12 +258,13 @@
       box-shadow: var(--shadow);
       display: flex;
       align-items: center;
+      justify-content: space-between;
       gap: 1.25rem;
     }
 
     .profile-photo {
-      width: 112px;
-      height: 112px;
+      width: 100px;
+      height: 100px;
       border-radius: 12px;
       object-fit: cover;
       object-position: center top;
@@ -499,6 +500,7 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.75rem;
+      align-items: start;
     }
 
     .case-card {
@@ -587,13 +589,7 @@
       gap: 0.45rem;
     }
 
-    /* Three Column Grid & Info Cards */
-    .three-col-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5rem;
-    }
-
+    /* Info Cards */
     .info-card {
       background: #ffffff;
       border: 1px solid var(--border);
@@ -688,6 +684,7 @@
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.75rem;
+      align-items: start;
     }
 
     .clean-list {
@@ -711,41 +708,69 @@
     .dog-gallery {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 1.5rem;
-      margin-bottom: 2rem;
+      gap: 1.75rem;
+      margin-bottom: 1.75rem;
     }
 
     .dog-frame {
       background: var(--blue-soft);
-      border: 1px dashed var(--blue-border);
+      border: 1px solid var(--blue-border);
       border-radius: var(--radius);
-      padding: 1.75rem;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      min-height: 220px;
     }
 
     .dog-frame img {
       width: 100%;
-      max-height: 280px;
+      height: 320px;
       object-fit: cover;
-      border-radius: 8px;
-      margin-bottom: 0.75rem;
+      object-position: center;
+      display: block;
     }
 
     .dog-frame-caption {
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       font-weight: 600;
       color: var(--navy);
+      padding: 0.85rem 1.25rem;
+      background: #ffffff;
+      border-top: 1px solid var(--blue-border);
     }
 
-    .dog-frame-sub {
-      font-size: 0.8rem;
+    /* Closing CTA Banner */
+    .cta-banner {
+      background: var(--blue-soft);
+      border-top: 1px solid var(--blue-border);
+      padding: 3.5rem 0;
+    }
+
+    .cta-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .cta-text {
+      max-width: 680px;
+    }
+
+    .cta-text h2 {
+      font-size: 1.65rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .cta-text p {
       color: var(--text-muted);
-      margin-top: 0.25rem;
+      font-size: 0.98rem;
+    }
+
+    .cta-actions {
+      display: flex;
+      gap: 0.85rem;
+      flex-wrap: wrap;
     }
 
     /* Footer */
@@ -797,7 +822,6 @@
       .two-col-feature,
       .visual-banner,
       .case-grid,
-      .three-col-grid,
       .cap-grid,
       .cert-grid,
       .edu-awards-grid,
@@ -858,7 +882,7 @@
           <p class="eyebrow">Growth Marketing • Marketing &amp; Revenue Operations • AI &amp; AEO Architecture</p>
           <h1>Marketing operations &amp; demand gen, end to end: strategy, systems, and <em>measurable pipeline.</em></h1>
           <p class="hero-lead">
-            I’m a B2B SaaS Growth Marketing and Marketing Operations leader with 15+ years of experience scaling revenue and MarTech infrastructure across telecommunications, healthcare, finance, and enterprise tech. My magic is blending strategic vision with hands-on operational excellence—building the lead scoring models, AI workflows, and web journeys that turn marketing into a predictable revenue engine.
+            I’m a B2B SaaS &amp; Enterprise Growth Marketing and Marketing Operations leader with 15+ years of experience scaling revenue and MarTech infrastructure across telecommunications, healthcare, finance, and global e-commerce. My magic is blending strategic vision with hands-on operational excellence—building the lead scoring models, AI workflows, and web journeys that turn marketing into a predictable revenue engine.
           </p>
           <p class="hero-sub">
             Whether consolidating redundant platforms to save six figures, pioneering Answer Engine Optimization (AEO) for AI search discovery, or coaching cross-functional teams, I believe in explaining the "whys," keeping data clean, and never being afraid to click around and find out.
@@ -880,11 +904,12 @@
         <!-- Profile Photo & Executive Metric Cards -->
         <aside class="hero-right" aria-label="Profile and Career Highlights">
           <div class="profile-card">
-           <div class="profile-meta">
+            <div class="profile-meta">
               <h2>Karin Holmgren</h2>
               <p>Growth Marketing &amp; Marketing Operations</p>
-       <img src="profile.png" height="100">
+              <a href="mailto:karinholmgren1@gmail.com" class="profile-email">karinholmgren1@gmail.com</a>
             </div>
+            <img src="profile.png" alt="Karin Holmgren" class="profile-photo" />
           </div>
 
           <div class="hero-metrics">
@@ -921,16 +946,16 @@
         <div class="two-col-feature">
           <ul class="impact-list">
             <li>
-              <strong>Rebuilt Funnel &amp; Lead Governance:</strong> Architected lead scoring and MQL-to-SQL-to-Opportunity workflows across HubSpot and Salesforce, lifting MQL-to-opportunity conversion from <strong>7% to 28%</strong> and growing marketing-sourced opportunities by <strong>64%</strong>.
+              <strong>Rebuilt Funnel &amp; Lead Governance:</strong> Standardized lifecycle scoring and Sales handoffs across HubSpot and Salesforce, driving a <strong>4x lift in MQL-to-opportunity conversion</strong> and growing qualified marketing opportunities by <strong>64%</strong>.
             </li>
             <li>
-              <strong>Pioneered Answer Engine Optimization (AEO):</strong> Tailored web architecture, schema markup, and structured content for ChatGPT, Perplexity, and Gemini—expanding first-page keywords to 125+ and generating <strong>$2M in ChatGPT-attributed pipeline</strong> within one month.
+              <strong>Pioneered Answer Engine Optimization (AEO):</strong> Built an AI search discovery strategy across ChatGPT, Perplexity, and Gemini—expanding first-page keywords to 125+ and generating <strong>$2M in ChatGPT-attributed pipeline</strong> within one month.
             </li>
             <li>
-              <strong>Overhauled Web Journey &amp; Site Speed:</strong> Executed Conversion Rate Optimization (CRO) and technical performance upgrades that lifted site speed scores from <strong>40 to 90</strong> and expanded website funnel contribution from <strong>65% to 95%</strong> ($13M+ pipeline).
+              <strong>Overhauled Web Journey &amp; Site Speed:</strong> Led technical performance and CRO initiatives that lifted site speed from <strong>40 to 90</strong> and expanded website funnel contribution to <strong>95% ($13M+ pipeline)</strong>.
             </li>
             <li>
-              <strong>Consolidated GTM Stack &amp; Automated Sales Handoffs:</strong> Retired Pardot and Outreach to consolidate workflows into HubSpot (saving <strong>$95K annually</strong>) and built automated workflows using Co-Pilot and Gemini to route e-commerce webstore orders directly to Sales.
+              <strong>Consolidated GTM Stack &amp; Automated Sales Handoffs:</strong> Unified marketing automation and SDR outreach inside HubSpot—cutting <strong>$95K in annual software spend</strong>—and deployed AI-assisted order routing for the new e-commerce webstore.
             </li>
             <li>
               <strong>Led &amp; Coached a 5-Person Cross-Functional Team:</strong> Managed specialists across Marketing Operations, automation, digital experience, SEO/social, and 2 SDRs, delivering 100% of campaigns on time and under budget.
@@ -980,7 +1005,7 @@
             </div>
             <div>
               <h4>Campaign Rigor</h4>
-              <p>Data driven messaging, test & experiements, structured QA, and waterfall ROI reporting across every campaign.</p>
+              <p>Data-driven messaging, testing &amp; experiments, structured QA, and waterfall ROI reporting across every campaign.</p>
             </div>
           </div>
           <div class="visual-tile">
@@ -1029,7 +1054,7 @@
             <div class="case-top">
               <span class="case-category">Full-Funnel Scaling &amp; ABM • IntelePeer.ai</span>
               <h3>Scaling Enterprise Pipeline 240% &amp; LinkedIn Ads Revitalization</h3>
-              <p class="case-metric">$5M → $17M Pipeline • $4.4M LinkedIn Ads Pipeline</p>
+              <p class="case-metric">$5M → $17M Pipeline • +50% Budget Earned</p>
               <p class="case-summary">
                 Architected an integrated ABM, paid social, and real-time lead routing infrastructure that contributed to a 233% surge in company ARR ($30M to $100M).
               </p>
@@ -1046,7 +1071,6 @@
               </ul>
               <h4>Results</h4>
               <ul>
-      
                 <li>Generated <strong>$4.4M</strong> in pipeline from revitalized LinkedIn Ads and <strong>$5M+</strong> from tiered ABX programs</li>
                 <li>Earned a <strong>50% marketing budget increase</strong> via transparent waterfall ROI reporting</li>
               </ul>
@@ -1076,7 +1100,7 @@
               <h4>Results</h4>
               <ul>
                 <li>Captured <strong>$95,000</strong> in recurring annual software savings</li>
-                <li>Lifted MQL-to-Opportunity conversion rates <strong>3.5x (7% to 28%)</strong></li>
+                <li>Lifted MQL-to-Opportunity conversion rates <strong>4x (7% to 28%)</strong></li>
                 <li>Eliminated manual order data entry between e-commerce and CRM teams</li>
               </ul>
             </div>
@@ -1114,7 +1138,7 @@
       </div>
     </section>
 
-    <!-- Core Capabilities Matrix -->
+    <!-- Core Capabilities -->
     <section id="capabilities" class="section section-alt">
       <div class="container">
         <div class="section-header">
@@ -1167,67 +1191,66 @@
             <h3>Leadership &amp; Program Delivery</h3>
             <div class="tag-cloud">
               <span>Global &amp; Offshore Team Leadership</span>
-              <span>SDR &amp; Hiring &amp; Coaching</span>
+              <span>SDR Hiring &amp; Coaching</span>
               <span>Vendor &amp; Budget Optimization</span>
               <span>E-Commerce Platform Migrations</span>
-    
-              <span>Cross-Functional Sales & RevOps Alignment</span>
+              <span>Cross-Functional Sales &amp; RevOps Alignment</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-   <!-- Dedicated Certifications Section -->
-<section id="certifications" class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Credentials</span>
-      <h2>Certifications</h2>
-      <p class="section-subtitle">Verified platform, account-based marketing, and revenue operations credentials.</p>
-    </div>
+    <!-- Dedicated Certifications Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Credentials</span>
+          <h2>Certifications</h2>
+          <p class="section-subtitle">Verified platform, account-based marketing, and revenue operations credentials.</p>
+        </div>
 
-    <div class="cert-grid">
-      <div class="cert-card">
-        <span class="cert-issuer">Marketing Ops</span>
-        <h3>Certified Marketing Operations Professional</h3>
-        <p class="cert-id">Credential ID: #b3a08ce8-2a78-42c4-9e9a-12f4d5c9e00e</p>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <span class="cert-issuer">Marketing Ops</span>
+            <h3>Certified Marketing Operations Professional</h3>
+            <p class="cert-id">Credential ID: #b3a08ce8-2a78-42c4-9e9a-12f4d5c9e00e</p>
+          </div>
+
+          <div class="cert-card">
+            <span class="cert-issuer">Google</span>
+            <h3>Google AI Professional Certification</h3>
+            <p class="cert-id">Credential ID: #PN8LU5Z184GQ</p>
+          </div>
+
+          <div class="cert-card">
+            <span class="cert-issuer">Salesforce</span>
+            <h3>Certified Marketing Cloud Email Specialist</h3>
+            <p class="cert-id">Credential ID: #17651079 • Also recognized as a Salesforce Marketing Champion</p>
+          </div>
+
+          <div class="cert-card">
+            <span class="cert-issuer">Demandbase</span>
+            <h3>Account-Based Marketing (ABM) &amp; Account-Based Experience (ABX)</h3>
+            <p class="cert-id">3x Certified • Credential ID: #r55yvs2cfobq</p>
+          </div>
+
+          <div class="cert-card">
+            <span class="cert-issuer">HubSpot Academy</span>
+            <h3>Marketing &amp; Revenue Operations Certified</h3>
+            <p class="cert-id">Lifecycle architecture, attribution modeling &amp; CRM governance</p>
+          </div>
+
+          <div class="cert-card">
+            <span class="cert-issuer">Balanced Body &amp; Yoga Alliance</span>
+            <h3>Certified E-RYT Yoga &amp; Mat Pilates Instructor</h3>
+            <p class="cert-id">Balanced Body Pilates programming &amp; multi-modality yoga instruction</p>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="cert-card">
-        <span class="cert-issuer">Google</span>
-        <h3>Google AI Professional Certification</h3>
-        <p class="cert-id">Credential ID: #PN8LU5Z184GQ</p>
-      </div>
-
-      <div class="cert-card">
-        <span class="cert-issuer">Salesforce</span>
-        <h3>Certified Marketing Cloud Email Specialist</h3>
-        <p class="cert-id">Credential ID: #17651079 • Also recognized as a Salesforce Marketing Champion</p>
-      </div>
-
-      <div class="cert-card">
-        <span class="cert-issuer">Demandbase</span>
-        <h3>Account-Based Marketing (ABM) &amp; Account-Based Experience (ABX)</h3>
-        <p class="cert-id">3x Certified • Credential ID: #r55yvs2cfobq</p>
-      </div>
-
-      <div class="cert-card">
-        <span class="cert-issuer">HubSpot Academy</span>
-        <h3>Marketing &amp; Revenue Operations Certified</h3>
-        <p class="cert-id">Lifecycle architecture, attribution modeling &amp; CRM governance</p>
-      </div>
-
-      <div class="cert-card">
-        <span class="cert-issuer">Balanced Body &amp; Yoga Alliance</span>
-        <h3>Certified ERYT Yoga &amp; Mat Pilates Instructor</h3>
-        <p class="cert-id">Balanced Body Pilates programming &amp; multi-modality yoga instruction</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-    <!-- Education & Honors Section (Only Education and Honors) -->
+    <!-- Education & Honors Section -->
     <section id="education-honors" class="section section-alt">
       <div class="container">
         <div class="section-header">
@@ -1279,52 +1302,59 @@
       </div>
     </section>
 
-   <!-- Beyond the Desk Section -->
-<section id="beyond-the-desk" class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="section-tag">Life Outside Work</span>
-      <h2>Beyond the Desk</h2>
-      <p class="section-subtitle">When I step away from dashboards and lead routing rules, you'll find me outdoors on the Connecticut coast or on a yoga mat.</p>
-    </div>
-
-    <!-- Top Row: 2 Photo Frames -->
-    <div class="dog-gallery">
-      <div class="dog-frame">
-        <div class="visual-icon" style="margin-bottom: 0.75rem;" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 5.172C10 3.782 8.423 2.679 6.5 3c-2.823.47-4.113 6.006-4 7 .08.703 1.725 1.722 3.656 1 1.261-.472 1.96-1.45 2.344-2.5"/><path d="M14.267 5.172c0-1.39 1.577-2.493 3.5-2.172 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5"/><path d="M8 14v.5"/><path d="M16 14v.5"/><path d="M11.25 16.25h1.5L12 17l-.75-.75Z"/><path d="M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444c0-1.061-.162-2.2-.493-3.309m-9.243-6.082A8.801 8.801 0 0 1 12 5c.78 0 1.5.108 2.161.306"/></svg>
+    <!-- Beyond the Desk Section -->
+    <section id="beyond-the-desk" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Life Outside Work</span>
+          <h2>Beyond the Desk</h2>
+          <p class="section-subtitle">When I step away from dashboards and lead routing rules, you'll find me outdoors on the Connecticut coast or on a yoga mat.</p>
         </div>
-        <span class="dog-frame-caption">Charlie &amp; Coco</span>
-        <span class="dog-frame-sub"><img src="dogs.png"></span>
-      </div>
 
-      <div class="dog-frame">
-        <div class="visual-icon" style="margin-bottom: 0.75rem;" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2"/><path d="M12 7v6"/><path d="M9 10h6"/><path d="M8 19l4-6 4 6"/></svg>
+        <div class="dog-gallery">
+          <div class="dog-frame">
+            <img src="dogs.png" alt="Charlie and Coco" />
+            <span class="dog-frame-caption">Charlie &amp; Coco</span>
+          </div>
+
+          <div class="dog-frame">
+            <img src="yoga.png" alt="Yoga and Mat Pilates" />
+            <span class="dog-frame-caption">Yoga &amp; Mat Pilates</span>
+          </div>
         </div>
-        <span class="dog-frame-caption">Yoga &amp; Mat Pilates</span>
-        <span class="dog-frame-sub"><img src="yoga.png"></span>
-      </div>
-    </div>
 
-    <!-- Bottom Row: 2 Matching Info Cards -->
-    <div class="edu-awards-grid">
-      <div class="info-card">
-        <h3>Charlie &amp; Coco</h3>
-        <p>
-          Life at home revolves around our two rescue dogs and outdoor walks around our beach town.
-        </p>
-      </div>
+        <div class="edu-awards-grid">
+          <div class="info-card">
+            <h3>Charlie &amp; Coco</h3>
+            <p>
+              Life at home revolves around our two rescue dogs and outdoor walks around our beach town.
+            </p>
+          </div>
 
-      <div class="info-card">
-        <h3>Yoga &amp; Mat Pilates</h3>
-        <p>
-          Certified E-RYT Yoga and Balanced Body mat Pilates instructor. I teach weekly community and studio classes focused on accessible movement, alignment, and breathwork.
-        </p>
+          <div class="info-card">
+            <h3>Yoga &amp; Mat Pilates</h3>
+            <p>
+              Certified E-RYT Yoga and Balanced Body mat Pilates instructor. I teach weekly community and studio classes focused on accessible movement, alignment, and breathwork.
+            </p>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
+
+    <!-- Closing CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div class="cta-text">
+          <h2>Ready to build a predictable revenue engine?</h2>
+          <p>I’m currently exploring full-time remote or Connecticut/Tri-State hybrid leadership roles in Growth Marketing, Demand Generation, and Marketing/Revenue Operations.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="mailto:karinholmgren1@gmail.com" class="btn btn-primary">Email Karin →</a>
+          <a href="https://www.linkedin.com/in/karinholmgren/" target="_blank" rel="noopener" class="btn btn-outline">Connect on LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -1341,35 +1371,27 @@
   </footer>
 
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const toggles = document.querySelectorAll('.case-toggle');
-      toggles.forEach((button) => {
-        button.addEventListener('click', () => {
-          const card = button.closest('.case-card');
-          const details = card.querySelector('.case-details');
-          const isExpanded = button.getAttribute('aria-expanded') === 'true';
-          button.setAttribute('aria-expanded', !isExpanded);
-          details.hidden = isExpanded;
-          button.textContent = isExpanded
-            ? 'View Architecture & Breakdown +'
-            : 'Hide Architecture & Breakdown −';
-        });
+    // Mobile navigation toggle
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    if (menuBtn && navLinks) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', isOpen);
       });
+    }
 
-      const menuBtn = document.querySelector('.mobile-menu-btn');
-      const navLinks = document.querySelector('.nav-links');
-      if (menuBtn && navLinks) {
-        menuBtn.addEventListener('click', () => {
-          const isOpen = navLinks.classList.toggle('open');
-          menuBtn.setAttribute('aria-expanded', isOpen);
-        });
-        navLinks.querySelectorAll('a').forEach((link) => {
-          link.addEventListener('click', () => {
-            navLinks.classList.remove('open');
-            menuBtn.setAttribute('aria-expanded', 'false');
-          });
-        });
-      }
+    // Brag Book case study accordion toggles
+    document.querySelectorAll('.case-toggle').forEach((button) => {
+      button.addEventListener('click', () => {
+        const details = button.nextElementSibling;
+        const expanded = button.getAttribute('aria-expanded') === 'true';
+        button.setAttribute('aria-expanded', !expanded);
+        details.hidden = expanded;
+        button.textContent = expanded
+          ? 'View Architecture & Breakdown +'
+          : 'Hide Architecture & Breakdown −';
+      });
     });
   </script>
 </body>
