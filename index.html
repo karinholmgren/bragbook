@@ -244,13 +244,13 @@
       background: var(--blue-border);
     }
 
-    /* Profile Card & Hero Metric Cards */
+    /*  Card & Hero Metric Cards */
     .hero-right {
       display: grid;
       gap: 1.15rem;
     }
 
-    .profile-card {
+    .-card {
       background: #ffffff;
       border: 1px solid var(--blue-border);
       border-radius: var(--radius);
@@ -262,7 +262,7 @@
       gap: 1.25rem;
     }
 
-    .profile-photo {
+    .-photo {
       width: 100px;
       height: 100px;
       border-radius: 12px;
@@ -272,7 +272,7 @@
       flex-shrink: 0;
     }
 
-    .profile-meta h2 {
+    .-meta h2 {
       font-size: 1.2rem;
       margin-bottom: 0.2rem;
     }
@@ -901,16 +901,17 @@
           </div>
         </div>
 
-        <!-- Profile Photo & Executive Metric Cards -->
-        <aside class="hero-right" aria-label="Profile and Career Highlights">
-          <div class="profile-card">
-            <div class="profile-meta">
-              <h2>Karin Holmgren</h2>
-              <p>Growth Marketing &amp; Marketing Operations</p>
-              <a href="mailto:karinholmgren1@gmail.com" class="profile-email">karinholmgren1@gmail.com</a>
-            </div>
-            <img src="profile.png" alt="Karin Holmgren" class="profile-photo" />
-          </div>
+       
+      <!-- Profile Photo & Executive Metric Cards -->
+<aside class="hero-right" aria-label="Profile and Career Highlights">
+  <div class="profile-card">
+    <img src="profile.png" alt="Karin Holmgren" class="profile-photo" />
+    <div class="profile-meta">
+      <h2>Karin Holmgren</h2>
+      <p>Growth Marketing &amp; Marketing Operations</p>
+      <a href="mailto:karinholmgren1@gmail.com" class="profile-email">karinholmgren1@gmail.com</a>
+    </div>
+  </div>
 
           <div class="hero-metrics">
             <div class="metric-card">
